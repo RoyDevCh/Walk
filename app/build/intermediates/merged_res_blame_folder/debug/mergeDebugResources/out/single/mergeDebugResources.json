@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.walk.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.walk.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.walk.app-debug-34:/layout_activity_map.xml.flat",
+        "source": "com.walk.app-main-36:/layout/activity_map.xml"
+    }
+]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF9800</color>
+    <color name="black">#000000</color>
+    <color name="marker_end">#F44336</color>
+    <color name="marker_start">#4CAF50</color>
+    <color name="primary">#4CAF50</color>
+    <color name="primary_dark">#388E3C</color>
+    <color name="primary_light">#C8E6C9</color>
+    <color name="route_color">#4CAF50</color>
+    <color name="route_passed">#9E9E9E</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#888888</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">散步</string>
+    <string name="btn_start">开始规划路线</string>
+    <string name="channel_description">散步导航后台服务通知</string>
+    <string name="channel_name">散步导航</string>
+    <string name="distance_invalid">请输入有效的距离（0.5-20公里）</string>
+    <string name="input_distance_hint">请输入目标公里数</string>
+    <string name="locating">正在获取定位...</string>
+    <string name="location_failed">定位失败，请检查权限</string>
+    <string name="location_success">定位成功</string>
+    <string name="nav_finish">已完成散步！</string>
+    <string name="nav_pause">暂停导航</string>
+    <string name="nav_start">开始导航</string>
+    <string name="notification_text">正在为您播报导航信息</string>
+    <string name="notification_title">散步导航中</string>
+    <string name="permission_rationale">需要定位权限来获取您的位置并规划路线</string>
+    <string name="route_failed">路线规划失败，请重试</string>
+    <string name="route_generated">路线规划完成</string>
+    <string name="route_generating">正在规划路线...</string>
+    <style name="Theme.Walk" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>
